@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8"/>
+        <title>Mokepon</title>
+        <link rel="stylesheet" href="./styles.css">
+
+    </head>
+    <body>        
+        <section id="Mascotas">
+            <h1 class="title">MOKEPON </h1>
+            
+            <h2 class="subtitle">Elige tu mascota </h2>
+
+            <div class="cards">
+
+            <input type="radio" name="mascota" id="hipodoge" class="input-card-mokepon"/>
+            <label class= "card-mokepon" for="hipodoge">
+                <img src="./assets/Hipodoge.png" alt="HYPODOGE">
+                <p>HYPODOGE</p>
+            </label>
+            
+
+            <input type="radio" name="mascota" id="capipepo" class="input-card-mokepon"/>
+            <label class= "card-mokepon" for="capipepo">
+                <img src="./assets/capipepo.png" alt="CAPIPEPO">
+                <p>CAPIPEPO</p>
+            </label>
+            
+
+            <input type="radio" name="mascota" id="ratigueya" class="input-card-mokepon"/>
+            <label class= "card-mokepon" for="ratigueya">
+                <img src="./assets/Ratigueya.png" alt="RATIGUEYA">
+                <p>RATIGUEYA</p>
+            </label>
+            
+            <!--Hipodoge -> Agua
+            Capipepo -> Tierra
+            Ratigueya -> Fuego
+            Langostelvis -> Agua y Fuego
+            Tucapalma -> Agua y Tierra
+            Pydos -> Tierra y fuego -->
+
+            </div>
+
+            <button class="button-select-mokepon" id="boton-mascota">Seleccionar</button>
+            
+            
+
+        </section>
+
+
+        <section id="Attack">
+            <h1 class="title">Mokepon</h1>
+
+            <h2 class="subtitle">Elige tu ataque </h2>
+
+            <!--<div class="attack-buttons"> -->
+            <div class="attack-section">
+                <button class="attack-buttons" id="boton-fuego" >
+                    <img src="./assets/fire.png" alt="Fuego">
+                    <p>Fuego</p>
+                </button>
+                <button class="attack-buttons" id="boton-agua" >
+                    <img src="./assets/air.png" alt="Agua">
+                    <p>Agua</p>
+                </button>
+                <button class="attack-buttons" id="boton-tierra" >
+                    <img src="./assets/soil.png" alt="Tierra">
+                    <p>Tierra</p>
+                </button>
+            </div>
+
+            
+            <div id="Mensajes">
+
+                    <p id="result"> Que la fuerza te acompañe </p>
+
+                    <section id="Reinicio">
+                    <button id="boton-reiniciar">Reiniciar</button>
+                    </section>
+                    <!-- <p>Tu mascota atacó con <span id="elementoJugador"></span>, las mascotas del enemigo atacó con <span id="elementoEnemigo"></span>- <span>Ganaste🎉</span></p> -->
+            </div>
+
+                
+
+            
+
+            <div class="Attack-result-container">
+                <div class="player-result-class">
+                    <p id="vidas-jugador">3</p>
+                    <p id="mascota-jugador"></p>
+                    <div id="player-attack"></div>
+                    <!-- <p>Tu mascota  tiene  vidas</p> -->
+                </div>
+
+                <div  class="enemy-result-class">
+                    <p id="vidas-enemigo">3</p>
+                    <p id="mascota-enemigo"></p>
+                    <div id="enemy-attack"></div>
+                   <!--  <p>La mascota  del enemigo tiene  vidas</p> -->
+                </div>
+            
+            </div>
+            
+            <!-- <div class="Attack-result-container">
+                <div id="player-Result" class="player-result-class">
+                    <p id="vidas-jugador">3</p>
+                    <p id="mascota-jugador"></p>
+                    <div id="player-attack"></div>
+                </div>
+
+                <div id="enemy-result" class="enemy-result-class">
+                    <p id="vidas-enemigo">3</p>
+                    <p id="mascota-enemigo"></p>
+                    <div id="enemy-attack"></div>
+                </div>
+            
+            </div> -->
+            
+            
+        </section>
+
+  
+     <script src="./js/mokepon.js"></script> 
+    </body>
+
+
+
+

@@ -1,0 +1,334 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+body{
+
+    background-color: #2c2c2c;
+    color: white;
+    font-family: "Roboto", san-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+
+
+}
+
+.title {
+    color: white;
+    font-size: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family:"Montserrat", san-serif;
+}
+
+.subtitle {
+    color: white;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+
+
+
+
+#boton-reiniciar {
+    border-radius: 20px;
+    border-color: transparent;
+}
+
+
+#Mascotas {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+}
+
+/*#Ataque {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+}*/
+
+.card-mokepon {
+    
+    width: 158px;
+    height: 175px;
+    background:#525252;
+    padding: 10px;
+    box-sizing: border-box;
+    margin: 10px;
+    /*border:1px solid white;*/
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgb(29, 29, 29);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+    gap: 0px;
+    font-weight: bold;
+    letter-spacing: 0.1em;
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease;
+    cursor: pointer;
+    
+    
+    /*display: flex;
+    justify-content: center;
+    align-content: flex-end;
+    align-items: flex-end;
+    font-weight: bold;*/ 
+
+}
+
+.card-mokepon:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.20);
+}
+
+.card-mokepon:active {
+    transform: scale(0.97) translateY(0px);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.18);
+}
+
+
+.card-mokepon img{
+    width:145px;
+    display: flex;
+    padding: 0;
+    margin: 0px;
+    
+    /*justify-content: center;
+    align-content: flex-start;
+    align-items: flex-start;*/
+
+}
+
+.card-mokepon p{
+    margin: 0;
+    padding: 0;
+}
+
+
+input {
+
+    display: none;
+}
+
+.input-card-mokepon:checked + .card-mokepon{
+    background: #181818;
+
+}
+
+.cards {
+    display: flex;
+    gap: 8px;
+    margin: 10px;
+}
+
+
+.button-select-mokepon {
+    width: 150px;
+    height: 40px;
+    border-radius: 20px;
+    border-color: transparent;
+    background:#181818;
+    padding: 10px;
+    box-sizing: border-box;
+    margin: 10px;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    box-shadow: 5px 5px 10px rgb(29,29,29);
+    /*border: 1px solid white !important;*/
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    align-items: center;    
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease;
+    cursor: pointer;
+    
+}
+
+.button-select-mokepon:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.20);
+}
+
+.button-select-mokepon:active{
+    transform: translateY(0px);
+    box-shadow: 0 3px 10 px rgba(0,0,0,0.18)
+}
+
+
+
+
+#Attack{
+    /*display: flex;*/
+    flex-direction:column;
+    /*justify-content: center;*/
+    align-items: center;
+    /*align-content: center;*/
+
+}
+
+.attack-section{
+    display: flex;
+    flex-direction: row;
+    /*justify-content: center;*/
+    align-items: center;
+    /*align-content: center;*/
+    gap: 10px;
+}
+
+.attack-buttons{
+    width: 128px;
+    height: 150px;
+    /*box-sizing: border-box;]*/
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    border-radius: 20px;
+    border-color: transparent;
+    box-shadow: 5px 5px 10px rgb(29,29,29);
+    padding: 10px;
+    margin: 10px;
+    color: white;
+    font-family: "Roboto", san-serif;
+    font-weight: bold;
+    font-size: 15px; 
+    letter-spacing: 0.1em;
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease;
+    cursor: pointer;
+}
+
+.attack-buttons:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.20);
+}
+
+.attack-buttons:active{
+    transform: scale(0.97) translateY(0px);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.18);
+}
+
+
+
+
+#boton-fuego {
+    /*border-radius: 50px;
+    border-color: transparent;
+    color: white;
+    font-weight: bold;*/
+    background-color: #e47e1849;
+    display:flex;
+    flex-direction:column;
+    
+    
+}
+
+#boton-agua {
+    /*border-radius: 50px;
+    border-color: transparent;
+    color: white;
+    font-weight: bold;*/
+    background-color: #00e5d634;
+    display: flex;
+    flex-direction:column;
+}
+
+#boton-tierra {
+    /*border-radius: 50px;
+    border-color: transparent;
+    color: white;
+    font-weight: bold;*/
+    background-color: #c09f5921;
+    display: flex;
+    flex-direction:column;
+}
+
+#Mensajes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 350px;
+    height: 100px;
+    margin:15px;
+    border: 30px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+    font-size: 15px;
+    letter-spacing: 0.2em;
+    background-color:#18181850;
+    border-radius: 20px;
+    flex-direction: column;
+}
+
+#boton-reiniciar{
+    border: none;
+    color: white;
+    background-color:transparent;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 0.1em;
+}
+
+#boton-reiniciar:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.20);
+}
+
+#boton-reiniciar:active{
+    transform: scale(0.97) translateY(0px);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.18);
+}
+
+
+.Attack-result-container{
+    display: flex;
+    flex-direction: row;
+    gap: 40px; 
+
+}
+
+.player-result-class , .enemy-result-class {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+#vidas-jugador, #vidas-enemigo{
+    font-size: 50px;
+    font-weight: bold;
+    margin: 5px;
+}
+
+#mascota-jugador, #mascota-enemigo{
+    font-weight: bold;
+}
+
+@Media (max-width: 360px){
+    .cards, .attack-section{
+        flex-direction: column;
+    }
+
+}
